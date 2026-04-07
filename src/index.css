@@ -1,0 +1,68 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  body { 
+    @apply bg-surface text-on-surface antialiased overflow-x-hidden;
+  }
+}
+
+@layer components {
+  .glass-card {
+    background: rgba(39, 41, 53, 0.7);
+    backdrop-filter: blur(12px);
+    border: 0.5px solid rgba(66, 229, 176, 0.2);
+  }
+  .grid-pattern {
+    background-image: radial-gradient(circle, rgba(133, 148, 140, 0.05) 1px, transparent 1px);
+    background-size: 32px 32px;
+  }
+  .gradient-border-top {
+    border-top: 2px solid;
+    border-image: linear-gradient(135deg, #00C896, #6C63FF) 1;
+  }
+  .glass-panel {
+    background: rgba(39, 41, 53, 0.7);
+    backdrop-filter: blur(12px);
+    border: 0.5px solid rgba(66, 229, 176, 0.2);
+  }
+  .nervous-system-gradient {
+    background: radial-gradient(circle at 50% 50%, rgba(66, 229, 176, 0.15) 0%, rgba(17, 19, 30, 0) 70%);
+  }
+  .glow-orb {
+    filter: blur(80px);
+    opacity: 0.4;
+  }
+  .node-grid {
+    background-image: radial-gradient(circle, rgba(133, 148, 140, 0.05) 1px, transparent 1px);
+    background-size: 24px 24px;
+  }
+  .status-glow-success {
+    box-shadow: 0 0 12px rgba(66, 229, 176, 0.4);
+  }
+  .popular-glow {
+    box-shadow: 0 0 40px -10px rgba(0, 200, 150, 0.3);
+    border: 1px solid #42e5b0;
+  }
+  .grid-bg {
+    background-image: linear-gradient(to right, rgba(60, 74, 67, 0.05) 1px, transparent 1px),
+                      linear-gradient(to bottom, rgba(60, 74, 67, 0.05) 1px, transparent 1px);
+    background-size: 40px 40px;
+  }
+  .no-scrollbar::-webkit-scrollbar { 
+    display: none; 
+  }
+  .ethereal-gradient {
+    background: linear-gradient(135deg, rgba(66, 229, 176, 0.15) 0%, rgba(108, 99, 255, 0.15) 100%);
+  }
+  .ethereal-border {
+    border: 0.5px solid rgba(66, 229, 176, 0.2);
+  }
+  .pulse-glow {
+    box-shadow: 0 0 20px rgba(66, 229, 176, 0.1);
+  }
+  .btn-gradient {
+    background: linear-gradient(135deg, #00C896, #6C63FF);
+  }
+}
